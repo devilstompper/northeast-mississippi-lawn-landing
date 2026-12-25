@@ -16,7 +16,7 @@ export function Hero() {
         aria-hidden="true"
         style={{
           backgroundImage:
-            "radial-gradient(circle at 15% 20%, rgba(126, 211, 33, 0.35), transparent 36%), radial-gradient(circle at 85% 10%, rgba(197, 201, 206, 0.18), transparent 28%), linear-gradient(180deg, rgba(11, 11, 11, 0.15), rgba(11, 11, 11, 0.35))",
+            "radial-gradient(circle at 15% 20%, rgba(39, 226, 41, 0.32), transparent 36%), radial-gradient(circle at 85% 10%, rgba(186, 186, 186, 0.16), transparent 28%), linear-gradient(180deg, rgba(0, 0, 0, 0.12), rgba(0, 0, 0, 0.32))",
         }}
       />
       <div className="relative mx-auto grid max-w-6xl gap-10 px-4 py-16 sm:px-6 sm:py-24 lg:grid-cols-[1.2fr_0.8fr] lg:items-center">

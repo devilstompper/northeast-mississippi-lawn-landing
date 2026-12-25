@@ -13,9 +13,9 @@ export function BrandLogo({ className }: BrandLogoProps) {
     <img
       src="/logo.png"
       alt="Northeast Mississippi Lawn Care Services logo"
-      width={56}
+      width={61}
       height={56}
-      className={cn("h-14 w-auto max-w-[180px] object-contain", className)}
+      className={cn("h-14 w-auto max-w-[72px] rounded-md object-contain", className)}
     />
   );
 }
