@@ -11,10 +11,11 @@ npm run dev
 
 Open [http://localhost:3000](http://localhost:3000).
 
-## Drop in your logo and contact details
+## Logo and contact details
 
-1. Replace `public/logo.png` with the business logo. The sticky header uses this file at about 56px tall, and the same file is the favicon.
-2. Open `lib/site.ts` and replace `[PHONE NUMBER]` and `[EMAIL ADDRESS]`. Use a dialable value for `phoneTel`, such as `+16625550100`, and a readable value for `phoneDisplay`.
+The business logo lives at `public/logo.png`. The sticky header uses this file at about 56px tall, and the same file is the favicon.
+
+Phone and email are set in `lib/site.ts`. `phoneDisplay` is the readable number, and `phoneTel` is the dialable value used by Call Now links.
 
 The quote form validates in the browser only. It does not send email or store requests until a backend is added.
 

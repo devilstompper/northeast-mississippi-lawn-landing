@@ -3,10 +3,9 @@ export const site = {
   shortName: "Northeast MS Lawn Care",
   slogan: "Our Lawn Is Your Lawn",
   serviceArea: "North Mississippi and Southwest Tennessee",
-  // Replace these placeholders with the real phone number and email.
-  phoneDisplay: "[PHONE NUMBER]",
-  phoneTel: "[PHONE NUMBER]",
-  email: "[EMAIL ADDRESS]",
+  phoneDisplay: "(662) 665-1428",
+  phoneTel: "+16626651428",
+  email: "northeastmslcs@gmail.com",
 } as const;
 
 export const services = [

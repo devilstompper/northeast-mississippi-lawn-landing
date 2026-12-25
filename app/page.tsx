@@ -14,7 +14,7 @@ const jsonLd = {
   name: site.name,
   slogan: site.slogan,
   areaServed: site.serviceArea,
-  telephone: site.phoneDisplay,
+  telephone: site.phoneTel,
   email: site.email,
   description:
     "Residential lawn maintenance, commercial lawn maintenance, and landscape design across North Mississippi and Southwest Tennessee.",
