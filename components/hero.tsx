@@ -1,6 +1,3 @@
-Here is the current `components/hero.tsx`:
-
-```1:88:components/hero.tsx
 import { Phone } from "lucide-react";
 
 import { buttonVariants } from "@/components/ui/button";
