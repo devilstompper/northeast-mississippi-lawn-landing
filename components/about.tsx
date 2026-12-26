@@ -14,18 +14,13 @@ export function About() {
         </div>
         <div className="mt-6 max-w-3xl space-y-4 text-base leading-8 text-ink/80">
           <p>
-            {site.name} is rooted in {site.serviceArea}. We know the seasons,
-            the soils, and the neighborhoods we serve, and we show up ready to
-            do the job right.
+            {site.name} has been serving our local communities across North Mississippi and Southwest Tennessee since 2018. We know the seasons, the soils, and the neighborhoods we serve, and we show up ready to do the job right.
           </p>
           <p>
-            Quality and reliability come first. Whether we are mowing a family
-            yard or keeping a commercial property neat, we treat every visit
-            with the same standard we would want at our own homes.
+            Quality and reliability come first. Whether we are mowing a family yard or keeping a commercial property neat, we treat every visit with the same standard we would want at our own homes.
           </p>
           <p>
-            Our approach is personal and customer-first. You get straight
-            answers, a clear plan, and a team that remembers “{site.slogan}.”
+            Our approach is personal and customer-first. You get straight answers, a clear plan, and a team that remembers “{site.slogan}.”
           </p>
         </div>
       </div>
