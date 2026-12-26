@@ -1,6 +1,3 @@
-Here is the current `components/service-area.tsx`:
-
-```1:50:components/service-area.tsx
 import { site } from "@/lib/site";
 
 export function ServiceArea() {
