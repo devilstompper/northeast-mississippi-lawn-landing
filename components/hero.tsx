@@ -1,3 +1,6 @@
+Here is the current `components/hero.tsx`:
+
+```1:88:components/hero.tsx
 import { Phone } from "lucide-react";
 
 import { buttonVariants } from "@/components/ui/button";
@@ -8,16 +11,21 @@ export function Hero() {
   return (
     <section
       id="top"
-      className="relative overflow-hidden bg-forest text-white"
+      className="relative overflow-hidden bg-[#0a0a0a] text-white"
       aria-labelledby="hero-heading"
     >
       <div
-        className="pointer-events-none absolute inset-0 opacity-40"
+        className="pointer-events-none absolute inset-0 bg-cover bg-[center_right] bg-no-repeat"
         aria-hidden="true"
-        style={{
-          backgroundImage:
-            "radial-gradient(circle at 15% 20%, rgba(39, 226, 41, 0.32), transparent 36%), radial-gradient(circle at 85% 10%, rgba(186, 186, 186, 0.16), transparent 28%), linear-gradient(180deg, rgba(0, 0, 0, 0.12), rgba(0, 0, 0, 0.32))",
-        }}
+        style={{ backgroundImage: "url(/hero-lawn.jpg)" }}
+      />
+      <div
+        className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#0a0a0a] via-[#0a0a0a]/85 to-[#0a0a0a]/35"
+        aria-hidden="true"
+      />
+      <div
+        className="pointer-events-none absolute inset-0 bg-[#0a0a0a]/45 lg:bg-transparent"
+        aria-hidden="true"
       />
       <div className="relative mx-auto grid max-w-6xl gap-10 px-4 py-16 sm:px-6 sm:py-24 lg:grid-cols-[1.2fr_0.8fr] lg:items-center">
         <div>
@@ -48,7 +56,7 @@ export function Hero() {
               href={`tel:${site.phoneTel}`}
               className={cn(
                 buttonVariants({ variant: "outline", size: "lg" }),
-                "h-12 border-white/40 bg-transparent px-6 text-base text-white hover:bg-white/10 hover:text-white",
+                "h-12 border-lime bg-transparent px-6 text-base text-lime hover:bg-lime/10 hover:text-lime",
               )}
             >
               <Phone className="size-4" aria-hidden="true" />
@@ -57,7 +65,7 @@ export function Hero() {
           </div>
         </div>
 
-        <aside className="rounded-2xl border border-white/15 bg-white/5 p-6 shadow-lg backdrop-blur-sm">
+        <aside className="rounded-2xl border border-lime/30 bg-black/70 p-6 shadow-lg backdrop-blur-sm">
           <p className="text-sm font-medium tracking-wide text-lime uppercase">
             Serving locally
           </p>
@@ -81,3 +89,4 @@ export function Hero() {
     </section>
   );
 }
+```
