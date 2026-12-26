@@ -86,4 +86,3 @@ export function Hero() {
     </section>
   );
 }
-```
